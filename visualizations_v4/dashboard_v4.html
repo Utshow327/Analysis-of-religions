@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Vibe Dashboard v4</title></head><body>
+<h1>Vibe Analyzer — Clean Comparison</h1>
+<p><strong>Rules used:</strong> Islam = Quran only; Christianity = Bible only; Hinduism = Rigveda, Yajurveda, AtharvaVeda, Bhagavad Gita.</p>
+<h2>Source books used (per religion)</h2><ul>
+<li><strong>Islam:</strong> data\All-Religions-Json-main\Islam ❤️\quran_en.json — Corpus size: 24,241</li>
+<li><strong>Christianity:</strong> data\All-Religions-Json-main\Christianity\bible_english.json — Corpus size: 31,102</li>
+<li><strong>Hinduism:</strong> data\All-Religions-Json-main\Hinduism\Rigveda_en.json, data\All-Religions-Json-main\Hinduism\Yajurveda_en.json, data\All-Religions-Json-main\Hinduism\AtharvaVeda_en.json, data\All-Religions-Json-main\Hinduism\bhagavat_gita_english.json — Corpus size: 6,025</li>
+</ul>
+<h2>Charts</h2>
+<div style="margin:20px 0;"><img src="overview_v4.png" style="max-width:100%"></div>
+<div style="margin:20px 0;"><img src="emotion_heatmap_v4.png" style="max-width:100%"></div>
+<h2>Simple explanation (easy English)</h2>
+<p>We counted all passages ("verses") in each selected book set. Then we used an AI model to find verses that show positive emotions (like joy, love, gratitude, caring, admiration, optimism, relief, approval) with confidence &gt; 60%.</p>
+<p>Two ways to read the charts:</p><ol>
+<li><strong>Absolute counts</strong> — how many good verses were found in total (larger texts naturally can have more).</li>
+<li><strong>Normalized percentage</strong> — (good verses ÷ total verses) × 100 — this is the fair comparison between religions of different sizes.</li>
+</ol>
+</body></html>
